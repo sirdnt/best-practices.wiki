@@ -7,7 +7,10 @@ implementation 'net.gotev:speech:1.4.0'
 ### Implement
 #### Text to speech
 ```java
-
+Speech.getInstance().say("say something");
+```
+```java
+Speech.getInstance().say("say something", callback);
 ```
 #### Speech to text
 ```java
