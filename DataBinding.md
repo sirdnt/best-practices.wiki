@@ -29,6 +29,17 @@ protected void onCreate(Bundle savedInstanceState) {
    binding.setUser(user);
 }
 ```
+For fragment
+```java
+    @Override
+    public View onCreateView(LayoutInflater inflater, ViewGroup container,
+                             Bundle savedInstanceState) {
+        mBinding = DataBindingUtil.inflate(inflater, R.layout.fragment, container, false);
+        ...
+        return mBinding.getRoot();
+    }
+```
+
 ## [Expression language](https://developer.android.com/topic/libraries/data-binding/expressions#expression_language)  
 #### Example
 ```xaml
