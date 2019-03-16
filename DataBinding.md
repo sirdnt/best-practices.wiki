@@ -14,6 +14,9 @@ Root view should be \<layout\> tag, variables should be inside \<data> tag
 <layout xmlns:android="http://schemas.android.com/apk/res/android">
    <data>
        <variable name="user" type="com.example.User"/>
+       ...
+       <import type="com.example.MyViewModel" />
+       <variable name="model" type="MyViewModel" />
    </data>
    ...
 </layout>
