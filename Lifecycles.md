@@ -23,6 +23,6 @@ Then onCreate
 protected void onCreate(Bundle savedInstanceState) {
     ...
     MyObserver observer = new MyObserver();
-    getLifecycle().addObserver(observer);
+    observer. setLifecycle(getLifecycle());
 }
 ```
